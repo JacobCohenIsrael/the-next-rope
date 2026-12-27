@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 100 100">
+<defs>
+ <linearGradient id="sky" x2=".3" y2="1"><stop stop-color="#203962"/><stop offset="1" stop-color="#140d26"/></linearGradient>
+ <linearGradient id="gold" x2=".25" y2="1"><stop stop-color="#ffffbe"/><stop offset=".42" stop-color="#ffda53"/><stop offset="1" stop-color="#ff8823"/></linearGradient>
+ <path id="spark" d="M0-10Q1-1 8 0Q1 1 0 10Q-1 1-8 0Q-1-1 0-10" fill="white"/>
+ 
+</defs>
+<path fill="url(#sky)" d="M0 0H100V100H0z"/>
+<circle cx="50" cy="50" r="36" fill="none" stroke="url(#gold)" stroke-width="7" stroke-dasharray="128 25 55 18" transform="rotate(-35 50 50)"/>
+<g transform="rotate(36 50 50)"><path d="M46 63L50 96 54 63Z" fill="#5bf7ff"/><path d="M50 6L26 74 50 62 74 74Z" fill="#f2ffff"/><path d="M50 6V62L74 74Z" fill="#9fb7dd"/><path d="M50 30 44 53 56 53Z" fill="#142345"/></g><use href="#spark" x="18" y="25"/>
+</svg>
